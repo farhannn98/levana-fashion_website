@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Pasang Font Langsung di Sini */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400&display=swap");
+
+/* Cara setting variable warna & font di v4 */
+@theme {
+  --color-levana-white: #f5f5f0;
+  --color-levana-charcoal: #2c2c2e;
+  --color-levana-stone: #b4a694;
+
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--color-levana-white);
+  color: var(--color-levana-charcoal);
+  font-family: var(--font-sans);
+}
+
+/* Membuat scrolling terasa lebih natural */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Seleksi teks warna cantik */
+::selection {
+  background-color: #b4a694;
+  color: #f5f5f0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px; /* Jarak agar tidak mepet ke atas saat scroll ke ID */
+}
