@@ -68,7 +68,7 @@ const Hero = () => {
             transition={{ delay: 1.2, duration: 1 }}
             className="max-w-[280px] font-sans text-[10px] uppercase leading-relaxed tracking-[0.3em] text-levana-white/70 md:max-w-md md:text-xs"
           >
-            A Symphony of Sustainable Elegance <br />& Ancestral Craftsmanship
+            Symphony of Sustainable Elegance <br />& Ancestral Craftsmanship
           </motion.p>
         </div>
       </motion.div>
